@@ -236,3 +236,34 @@ if uploaded_file is not None:
                 )
 
         st.success("Image analysis completed.")
+        st.divider()
+
+st.header("About the Project")
+
+st.write("""
+This project presents an image-based currency visual
+screening system using computer vision techniques.
+
+The system compares an uploaded currency note image
+with stored reference images to identify the closest
+visual denomination and note side.
+""")
+
+st.subheader("Techniques Used")
+
+st.markdown("""
+- Image Preprocessing
+- Grayscale Conversion
+- ORB Feature Extraction
+- Brute Force Feature Matching
+- RANSAC Homography Estimation
+- Visual Reference Comparison
+""")
+
+st.subheader("System Limitation")
+
+st.info("""
+This system is an experimental visual screening tool.
+It cannot independently confirm genuine or counterfeit
+currency from an ordinary image.
+""")
