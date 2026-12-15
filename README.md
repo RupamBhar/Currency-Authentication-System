@@ -1,2 +1,3 @@
 # Currency-Authentication-System
 Image Based Currency Note Authentication and Visual Screening System
+path = kagglehub.dataset_download("vishalmane109/indian-currency-note-images-dataset-2020")
