@@ -202,18 +202,18 @@ if uploaded_file is not None:
                     df.head(6),
                     use_container_width=True
                 )
-                # ==========================================
+# ==========================================
 # CODE 71: Download Analysis Report
 # ==========================================
 
-csv_data = df.to_csv(index=False).encode("utf-8")
+                csv_data = df.to_csv(index=False).encode("utf-8")
 
-st.download_button(
-    label="Download Analysis Report (CSV)",
-    data=csv_data,
-    file_name="Currency_Analysis_Report.csv",
-    mime="text/csv"
-)
+                st.download_button(
+                label="Download Analysis Report (CSV)",
+                data=csv_data,
+                file_name="Currency_Analysis_Report.csv",
+                mime="text/csv"
+                )
 
                 st.error("AUTHENTICITY: INCONCLUSIVE")
 
