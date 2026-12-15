@@ -214,7 +214,15 @@ if uploaded_file is not None:
                 file_name="Currency_Analysis_Report.csv",
                 mime="text/csv"
                 )
+# ==========================================
+# CODE 73: Visual Matching Status
+# ==========================================
 
+                if int(best["RANSAC Inliers"]) >= 10:
+                    st.success("VISUAL REFERENCE MATCH FOUND")
+                else:
+                    st.warning("WEAK VISUAL MATCH")
+                    
                 st.error("AUTHENTICITY: INCONCLUSIVE")
 
                 st.info(
